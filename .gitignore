@@ -8,3 +8,10 @@ uploads/*
 reports/*
 !reports/.gitkeep
 .env
+
+# Local database migration and testing scripts
+check_mysql_data.py
+inspect_postgres.py
+migrate_mysql_to_postgres.py
+test_mysql.py
+test_postgres.py
