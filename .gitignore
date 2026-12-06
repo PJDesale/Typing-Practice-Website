@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+.env
