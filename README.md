@@ -70,3 +70,9 @@ Add your Gemini API key in `.streamlit/secrets.toml` under `[gemini]`. The AI Pr
 - Unknown database: execute `schema.sql` in Workbench.
 - Empty dashboard: create a student, sign in and complete practice tests.
 - Gemini unavailable: verify `[gemini] api_key`; AI is optional.
+  Writing
+
+🌐 Live Demo
+🚀 Try TypeWise Live: Click Here to Open TypeWise
+
+Experience the AI-powered typing practice platform with real-time typing performance analytics.
