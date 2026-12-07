@@ -14,7 +14,7 @@ def render_dashboard():
     uid = user["user_id"]
     s = student_summary(uid)
     hour = datetime.now().hour
-    greet = "Good morning" if hour < 12 else "Good afternoon" if hour < 18 else "Good evening"
+    greet = "Hello"
     first = _h.escape(user["full_name"].split()[0]) if user["full_name"].strip() else "there"
     if s["tests"]:
         line = f'You have completed {s["tests"]} test{"s" if s["tests"] != 1 else ""}. Your best speed is {s["best_wpm"]:.0f} WPM.'
