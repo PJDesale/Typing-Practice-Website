@@ -12,7 +12,7 @@ def generate_passage(topic, language, difficulty, length):
     try:
         from google import genai
         key = st.secrets["gemini"]["api_key"]
-        model = st.secrets["gemini"].get("model", "gemini-2.5-flash")
+        model = st.secrets["gemini"].get("model", "gemini-3.5-flash-lite")
         client = genai.Client(api_key=key)
         prompt = (f"Write an original typing-practice passage in English using plain keyboard characters, as one block of plain text "
                   f"with no headings, bullet points or markdown. Topic: {topic}. Difficulty: {difficulty}. "
